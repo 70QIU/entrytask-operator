@@ -1,0 +1,4 @@
+## Append samples of your project ##
+resources:
+- task_v1_podservice.yaml
+# +kubebuilder:scaffold:manifestskustomizesamples

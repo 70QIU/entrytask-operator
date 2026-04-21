@@ -1,0 +1,7 @@
+apiVersion: task.entrytask.com/v1
+kind: PodService
+metadata:
+  name: bad-sample
+spec:
+  image: ""
+  containerPort: 70000

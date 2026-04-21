@@ -1,0 +1,26 @@
+apiVersion: task.entrytask.com/v1
+kind: PodService
+metadata:
+  labels:
+    app.kubernetes.io/name: entrytask-operator
+    app.kubernetes.io/managed-by: kustomize
+  name: podservice-sample
+spec:
+  # 副本数（Deployment 会创建对应数量 Pod）
+  replicas: 3
+
+  # 容器镜像
+  image: nginx:1.25
+
+  # 容器名称（可选，不填默认用 CR 名）
+  name: nginx
+
+  # 容器端口（Pod 内监听）
+  containerPort: 80
+
+  # Service 暴露端口（外部访问）
+  servicePort: 8080
+
+  # 滚动更新策略
+  maxSurge: 1
+  maxUnavailable: 0

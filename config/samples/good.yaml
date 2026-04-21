@@ -1,0 +1,7 @@
+apiVersion: task.entrytask.com/v1
+kind: PodService
+metadata:
+  name: good-sample
+spec:
+  image: nginx:1.25
+  containerPort: 80
